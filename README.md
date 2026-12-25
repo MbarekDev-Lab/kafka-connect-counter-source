@@ -1,5 +1,7 @@
 # Counter Source Connector
 
+[![CI](https://github.com/MbarekDev-Lab/kafka-connect-counter-source/actions/workflows/ci.yml/badge.svg)](https://github.com/MbarekDev-Lab/kafka-connect-counter-source/actions/workflows/ci.yml)
+
 Kleiner Kafka-Connect-Source-Connector in Java. Er erzeugt fortlaufende Events (`id`, `message`, `created_at`)
 und merkt sich über **Offsets**, wo er aufgehört hat.
 
