@@ -1,0 +1,7 @@
+target/
+kafka/
+kafka-data/
+plugins/
+config/*.local.properties
+.idea/
+*.iml
